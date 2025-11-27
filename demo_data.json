@@ -1,0 +1,110 @@
+{
+  "user_profile": {
+    "userId": "GW_2025_001",
+    "name": "Arnav",
+    "daily_income_pattern": "irregular",
+    "currency": "INR",
+    "createdAt": "2025-01-01"
+  },
+
+  "summaries": {
+    "this_month_expense_total": 4320,
+    "this_month_income_total": 7280,
+    "current_budget_limit": 9000,
+    "budget_used_percent": 48,
+    "active_goals_count": 2,
+    "pending_udhari_total": 750
+  },
+
+  "recent_expenses": [
+    {
+      "amount": 50,
+      "category": "Food",
+      "note": "Morning Chai",
+      "timestamp": 1732662400
+    },
+    {
+      "amount": 180,
+      "category": "Fuel",
+      "note": "Petrol refill 1L",
+      "timestamp": 1732663000
+    },
+    {
+      "amount": 120,
+      "category": "Travel",
+      "note": "Auto fare to station",
+      "timestamp": 1732663600
+    },
+    {
+      "amount": 80,
+      "category": "Snacks",
+      "note": "Vada pav + water",
+      "timestamp": 1732664000
+    },
+    {
+      "amount": 250,
+      "category": "Maintenance",
+      "note": "Bike chain lubrication",
+      "timestamp": 1732664600
+    }
+  ],
+
+  "recent_income": [
+    {
+      "amount": 500,
+      "source": "Delivery (Swiggy)",
+      "timestamp": 1732651000
+    },
+    {
+      "amount": 350,
+      "source": "Delivery (Zomato)",
+      "timestamp": 1732652000
+    },
+    {
+      "amount": 650,
+      "source": "Cash tip + UPI tip",
+      "timestamp": 1732653000
+    },
+    {
+      "amount": 280,
+      "source": "Quick commerce run (Blinkit)",
+      "timestamp": 1732654000
+    }
+  ],
+
+  "goals": [
+    {
+      "goalName": "Buy New Phone",
+      "targetAmount": 15000,
+      "savedTillNow": 2800,
+      "deadline": "2025-12-30"
+    },
+    {
+      "goalName": "Emergency Fund",
+      "targetAmount": 10000,
+      "savedTillNow": 3200,
+      "deadline": "2026-03-01"
+    }
+  ],
+
+  "udhari": [
+    {
+      "person": "Raju",
+      "amount": 300,
+      "type": "lent",
+      "status": "pending"
+    },
+    {
+      "person": "Mohan",
+      "amount": 200,
+      "type": "borrowed",
+      "status": "pending"
+    },
+    {
+      "person": "Suresh",
+      "amount": 250,
+      "type": "lent",
+      "status": "pending"
+    }
+  ]
+}

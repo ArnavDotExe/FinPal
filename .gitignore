@@ -1,0 +1,6 @@
+.env
+.venv/ 
+__pycache__/
+*.pyc
+test.ipynb
+rag\__pycache__
